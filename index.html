@@ -397,6 +397,8 @@ function handleScroll() {
 }
 
 window.addEventListener("scroll", handleScroll);
+// Also trigger on page load in case the stats section is already in view
+handleScroll();
 </script>
 
 </body>
